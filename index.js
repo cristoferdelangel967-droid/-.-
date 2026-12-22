@@ -52,7 +52,7 @@ async function start(file) {
   if (isRunning) return;
   isRunning = true;
 
-  say('The Mystic\nBot', {
+  say('𝐇𝐑𝐙 \nBot', {
     font: 'chrome',
     align: 'center',
     gradient: ['red', 'magenta'],
