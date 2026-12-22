@@ -41,11 +41,10 @@ const handler = async (m, {isOwner, isAdmin, conn, text, participants, args, com
   const oi = `${tradutor.texto1[0]} ${pesan}`;
   let teks = `${tradutor.texto1[1]}  ${oi}\n\n${tradutor.texto1[2]}\n`;
   for (const mem of participants) {
-    // AQUÍ ESTABA EL ERROR: ahora usa phoneNumber, no id
-    const numeroReal = mem.phoneNumber || mem.id;
-    const numeroMostrar = numeroReal.split('@')[0].split(':')[0];
-    teks += `┣➥ ${getBandera(numeroReal)} @${numeroMostrar}\n`;
-  }
+  const numeroReal = mem.phoneNumber || mem.id;
+  const idParaEtiquetar = mem.id.split('@')[0].split(':')[0];
+  teks += `┣➥ ${getBandera(numeroReal)} @${idParaEtiquetar}\n`;
+} 
   teks += `*└* 𝐇𝐑𝐙 𝐁𝐎𝐓\n\n*▌│█║▌║▌║║▌║▌║▌║█*`;
   conn.sendMessage(m.chat, {text: teks, mentions: participants.map((a) => a.id)} );
 };
