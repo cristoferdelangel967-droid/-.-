@@ -35,9 +35,9 @@ const handler = async (m, { conn, usedPrefix }) => {
   // `performance.now()` seguidos, que solo daban microsegundos.
   const buildInfo = (ping) => ` ${tradutor.texto1[0]}
 
-  ${tradutor.texto1[1]} Bruno Sobrino
-  ${tradutor.texto1[2]} +5219996125657
-  ${tradutor.texto1[3]} paypal.me/BrunoSob
+  ${tradutor.texto1[1]} Hernandez
+  ${tradutor.texto1[2]} +212657722815
+  ${tradutor.texto1[3]} 
 
   ${tradutor.texto1[4]} ${ping}
   ${tradutor.texto1[5]} ${uptime}
