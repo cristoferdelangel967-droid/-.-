@@ -39,10 +39,10 @@ global.prems = [];
 global.BASE_API_DELIRIUS = "https://api.delirius.online";
 
 global.packname = 'Sticker';
-global.author = 'BrunoSobrino';
-global.wm = 'The Mystic - Bot';
-global.titulowm = 'Mystic Bot';
-global.titulowm2 = `Mystic Bot`
+global.author = 'Hernandez';
+global.wm = '𝐇𝐑𝐙 𝐁𝐎𝐓';
+global.titulowm = '𝐇𝐑𝐙 𝐁𝐎𝐓';
+global.titulowm2 = `𝐇𝐑𝐙 𝐁𝐎𝐓`
 global.igfg = 'The Mystic';
 global.wait = '*_[ ⏳ ] Cargando..._*';
 
