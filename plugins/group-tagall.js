@@ -25,9 +25,10 @@ const handler = async (m, {isOwner, isAdmin, conn, text, participants, args, com
   };
 
   const getBandera = (id) => {
+    if (!id) return '🌍';
+    // Si es LID puro, no tiene país
     if (id.includes('@lid')) return '🌍';
     const num = id.split('@')[0].split(':')[0];
-    // busca el código más largo primero, para que 593 no lo confunda con 59
     const codigos = Object.keys(banderas).sort((a, b) => b.length - a.length);
     for (const codigo of codigos) {
       if (num.startsWith(codigo)) return banderas[codigo];
@@ -40,8 +41,10 @@ const handler = async (m, {isOwner, isAdmin, conn, text, participants, args, com
   const oi = `${tradutor.texto1[0]} ${pesan}`;
   let teks = `${tradutor.texto1[1]}  ${oi}\n\n${tradutor.texto1[2]}\n`;
   for (const mem of participants) {
-    const numero = mem.id.split('@')[0].split(':')[0];
-    teks += `┣➥ ${getBandera(mem.id)} @${numero}\n`;
+    // AQUÍ ESTABA EL ERROR: ahora usa phoneNumber, no id
+    const numeroReal = mem.phoneNumber || mem.id;
+    const numeroMostrar = numeroReal.split('@')[0].split(':')[0];
+    teks += `┣➥ ${getBandera(numeroReal)} @${numeroMostrar}\n`;
   }
   teks += `*└* 𝐇𝐑𝐙 𝐁𝐎𝐓\n\n*▌│█║▌║▌║║▌║▌║▌║█*`;
   conn.sendMessage(m.chat, {text: teks, mentions: participants.map((a) => a.id)} );
