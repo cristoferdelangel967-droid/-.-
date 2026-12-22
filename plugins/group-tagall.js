@@ -32,3 +32,23 @@ const handler = async (m, {isOwner, isAdmin, conn, text, participants, args, com
     for (const codigo of codigos) {
       if (num.startsWith(codigo)) return banderas[codigo];
     }
+    return '🌍';
+  };
+  // --- FIN BANDERAS ---
+
+  const pesan = args.join` `;
+  const oi = `${tradutor.texto1[0]} ${pesan}`;
+  let teks = `${tradutor.texto1[1]}  ${oi}\n\n${tradutor.texto1[2]}\n`;
+  for (const mem of participants) {
+    const numero = mem.id.split('@')[0].split(':')[0];
+    teks += `┣➥ ${getBandera(mem.id)} @${numero}\n`;
+  }
+  teks += `*└* 𝐇𝐑𝐙 𝐁𝐎𝐓\n\n*▌│█║▌║▌║║▌║▌║▌║█*`;
+  conn.sendMessage(m.chat, {text: teks, mentions: participants.map((a) => a.id)} );
+};
+handler.help = ['tagall <mesaje>', 'invocar <mesaje>'];
+handler.tags = ['group'];
+handler.command = /^(tagall|invocar|invocacion|todos|invocación)$/i;
+handler.admin = true;
+handler.group = true;
+export default handler;
