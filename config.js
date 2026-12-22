@@ -39,11 +39,11 @@ global.prems = [];
 global.BASE_API_DELIRIUS = "https://api.delirius.online";
 
 global.packname = 'Sticker';
-global.author = 'Hernandez';
-global.wm = 'Hrz - Bot';
-global.titulowm = 'Hrz Bot';
-global.titulowm2 = `Hrz Bot`
-global.igfg = 'Hrz';
+global.author = 'BrunoSobrino';
+global.wm = 'The Mystic - Bot';
+global.titulowm = 'Mystic Bot';
+global.titulowm2 = `Mystic Bot`
+global.igfg = 'The Mystic';
 global.wait = '*_[ ⏳ ] Cargando..._*';
 
 global.imagen1 = fs.readFileSync('./src/assets/images/menu/languages/es/menu.png');
