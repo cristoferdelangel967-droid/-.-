@@ -67,7 +67,7 @@ const handler = async (m, { conn, usedPrefix, __dirname, isPrems }) => {
                 subConfig = getSubBotConfig(botNumber);
             } catch {}
         }
-        const botName = subConfig?.name || '𝐓𝐡𝐞 𝐌𝐲𝐬𝐭𝐢𝐜 - 𝐁𝐨𝐭';
+        const botName = subConfig?.name || '𝐇𝐑𝐙 𝐁𝐎𝐓';
         const rtotalreg = Object.values(global.db.data.users).filter(user => user.registered == true).length;
         const rtotal = Object.keys(global.db.data.users).length || '0';
 
