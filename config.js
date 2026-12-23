@@ -34,10 +34,10 @@ global.prems = [];
 global.BASE_API_DELIRIUS = "https://api.delirius.online";
 
 global.packname = 'Sticker';
-global.author = 'Hernandez';
-global.wm = '𝐇𝐑𝐙 𝐁𝐎𝐓';
-global.titulowm = '𝐇𝐑𝐙 𝐁𝐎𝐓';
-global.titulowm2 = `𝐇𝐑𝐙 𝐁𝐎𝐓`
+global.author = '𝐗';
+global.wm = '𝐃𝐀𝐑𝐊 𝐁𝐎𝐓';
+global.titulowm = '𝐃𝐀𝐑𝐊 𝐁𝐎𝐓';
+global.titulowm2 = `𝐃𝐀𝐑𝐊 𝐁𝐎𝐓`
 global.igfg = 'The Mystic';
 global.wait = '*_[ ⏳ ] Cargando..._*';
 
@@ -58,9 +58,9 @@ global.mes = d.toLocaleDateString('es', {month: 'long'});
 global.año = d.toLocaleDateString('es', {year: 'numeric'});
 global.tiempo = d.toLocaleString('en-US', {hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: true});
 //* ****************************
-global.wm2 = `${dia} ${fecha}\n𝐇𝐑𝐙 𝐁𝐎𝐓`;
-global.gt = '𝐇𝐑𝐙 𝐁𝐎𝐓';
-global.mysticbot = '𝐇𝐑𝐙 𝐁𝐎𝐓';
+global.wm2 = `${dia} ${fecha}\n𝐃𝐀𝐑𝐊 𝐁𝐎𝐓`;
+global.gt = '𝐃𝐀𝐑𝐊 𝐁𝐎𝐓';
+global.mysticbot = '𝐃𝐀𝐑𝐊 𝐁𝐎𝐓';
 global.channel = 'https://whatsapp.com/channel/0029Vaein6eInlqIsCXpDs3y';
 global.md = 'https://github.com/BrunoSobrino/TheMystic-Bot-MD';
 global.mysticbot = 'https://github.com/BrunoSobrino/TheMystic-Bot-MD';
